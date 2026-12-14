@@ -1780,6 +1780,16 @@ export const qm_data = {
       "tiktok": 10371,
       "facebook": 80835,
       "twitter": 10682
+    },
+    {
+      "date": "2026-12-14",
+      "instagram": 44380,
+      "tiktok": 10376,
+      "facebook": 80835,
+      "twitter": 10682,
+      "failed_scrapes": [
+        "facebook"
+      ]
     }
   ],
   "goals": {
