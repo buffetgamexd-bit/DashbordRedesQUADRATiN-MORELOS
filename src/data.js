@@ -1830,6 +1830,13 @@ export const qm_data = {
       "failed_scrapes": [
         "facebook"
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "instagram": 44600,
+      "tiktok": 10475,
+      "facebook": 80835,
+      "twitter": 10689
     }
   ],
   "goals": {
