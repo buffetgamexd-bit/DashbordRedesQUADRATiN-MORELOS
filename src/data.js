@@ -1950,6 +1950,16 @@ export const qm_data = {
         "instagram",
         "facebook"
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "instagram": 44687,
+      "tiktok": 10428,
+      "facebook": 80835,
+      "twitter": 10691,
+      "failed_scrapes": [
+        "facebook"
+      ]
     }
   ],
   "goals": {
